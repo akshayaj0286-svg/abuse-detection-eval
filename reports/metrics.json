@@ -1,0 +1,67 @@
+{
+  "baseline": {
+    "C": 1.0,
+    "threshold": 0.7708,
+    "accuracy": 0.941,
+    "pr_auc": 0.368,
+    "pr_auc_ci95": [
+      0.313,
+      0.428
+    ],
+    "precision": 0.543,
+    "precision_ci95": [
+      0.457,
+      0.623
+    ],
+    "recall": 0.256,
+    "recall_ci95": [
+      0.205,
+      0.303
+    ],
+    "recall_under_attack": {
+      "leetspeak": 0.155,
+      "swapped letters": 0.182,
+      "inserted dot": 0.138,
+      "repeated letters": 0.165
+    }
+  },
+  "hardened": {
+    "C": 3.0,
+    "threshold": 0.8187,
+    "accuracy": 0.941,
+    "pr_auc": 0.376,
+    "pr_auc_ci95": [
+      0.318,
+      0.435
+    ],
+    "precision": 0.533,
+    "precision_ci95": [
+      0.447,
+      0.617
+    ],
+    "recall": 0.242,
+    "recall_ci95": [
+      0.191,
+      0.294
+    ],
+    "recall_under_attack": {
+      "leetspeak": 0.246,
+      "swapped letters": 0.175,
+      "inserted dot": 0.242,
+      "repeated letters": 0.202
+    }
+  },
+  "comparison": {
+    "pr_auc_gain_ci95": [
+      -0.018,
+      0.033
+    ]
+  },
+  "always_no_accuracy": 0.939,
+  "test_posts": 4861,
+  "test_hate_posts": 297,
+  "false_positives_by_original_class": {
+    "offensive": 62,
+    "neither": 1
+  }
+}
